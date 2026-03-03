@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cowtry RPG</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --brand: #9A98FF;
+            --bg: #030407;
+        }
+        body { 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+            background-color: var(--bg); 
+            color: #f8fafc;
+        }
+        .text-brand { color: var(--brand); }
+        .bg-brand { background-color: var(--brand); }
+        
+        .glass { 
+            background: rgba(10, 12, 20, 0.4); 
+            backdrop-filter: blur(20px); 
+            border: 1px solid rgba(154, 152, 255, 0.08);
+        }
+
+        .input-group input, .input-group textarea, .input-group select {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(154, 152, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        .input-group input:focus, .input-group textarea:focus {
+            border-color: var(--brand);
+            background: rgba(154, 152, 255, 0.04);
+            outline: none;
+        }
+
+        /* Ajuste do alinhamento das etiquetas */
+        .step-label {
+            display: inline-block;
+            background: var(--brand);
+            color: #000;
+            font-weight: 800;
+            padding: 4px 14px;
+            border-radius: 8px;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: -12px;
+            margin-left: 20px;
+            position: relative;
+            z-index: 10;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <nav class="fixed w-full z-[100] glass border-b border-white/5">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <img src="https://i.postimg.cc/ry189QzN/IMG-20260222-WA0009.jpg" class="w-9 h-9 rounded-lg border border-brand/20 shadow-lg shadow-brand/10" alt="Cowtry Logo">
+                <div class="hidden sm:block leading-tight">
+                    <span class="block font-extrabold text-sm uppercase tracking-tighter">Cowtry <span class="text-brand">RPG</span></span>
+                    <span class="text-[9px] text-slate-500 font-bold uppercase tracking-[0.2em]">Corregedoria Administrativa</span>
+                </div>
+            </div>
+            
+            <a href="https://discord.gg/cowtryrpg" class="group flex items-center gap-2 bg-[#5865F2] hover:bg-[#4752c4] text-white text-[11px] font-bold px-5 py-2.5 rounded-xl transition-all active:scale-95 shadow-lg shadow-blue-500/10">
+                <i class="fab fa-discord text-sm"></i>
+                COWTRY RPG
+            </a>
+        </div>
+    </nav>
+
+    <header class="relative pt-44 pb-16 overflow-hidden">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-7xl font-black mb-6 tracking-tight text-white leading-none uppercase">Cowtry <span class="text-brand">RPG</span></h1>
+            <p class="text-slate-400 max-w-2xl mx-auto text-base leading-relaxed">Bem-vindo ao Cowtry RPG, um servidor criado para oferecer uma experiência realista e divertida para todos os players.</p>
+        </div>
+    </header>
+
+    <section class="py-10 container mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-6">
+            
+            <div class="flex flex-col">
+                <div class="step-label shadow-lg shadow-brand/20">Conexão</div>
+                <div class="glass p-6 pt-8 rounded-[2rem] h-full border border-white/5">
+                    <img src="https://i.postimg.cc/T1Xzm20C/IMG-20260223-WA0023.jpg" class="w-full aspect-video object-cover rounded-2xl mb-6 bg-slate-900 border border-white/5">
+                    <h3 class="text-lg font-bold text-white mb-2">IP de conexão</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">Conecte-se agora em nossa servidor o Cowtry espera por você.</p>
+                </div>
+            </div>
+
+            <div class="flex flex-col">
+                <div class="step-label shadow-lg shadow-brand/20">Qual sua escolha?</div>
+                <div class="glass p-6 pt-8 rounded-[2rem] h-full border border-white/5">
+                    <img src="https://i.postimg.cc/WbsR13hj/IMG-20260223-WA0013(1).jpg" class="w-full aspect-video object-cover rounded-2xl mb-6 bg-slate-900 border border-white/5">
+                    <h3 class="text-lg font-bold text-white mb-2">Início</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">Escolha qual caminho você seguirá no Cowtry.</p>
+                </div>
+            </div>
+
+            <div class="flex flex-col">
+                <div class="step-label shadow-lg shadow-brand/20">Cowtry RPG</div>
+                <div class="glass p-6 pt-8 rounded-[2rem] h-full border border-white/5">
+                    <img src="https://i.postimg.cc/vTF1CK7J/IMG-20260223-WA0015.jpg" class="w-full aspect-video object-cover rounded-2xl mb-6 bg-slate-900 border border-white/5">
+                    <h3 class="text-lg font-bold text-white mb-2">O Cowtry</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">O Cowtry está on-line 24h te esperando, e com uma equipe pronta e preparada pra garantir sua diversão.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="py-16 container mx-auto px-6 max-w-6xl">
+        <div class="glass p-8 md:p-14 rounded-[3rem] shadow-2xl">
+            <div class="flex items-center gap-4 mb-12">
+                <div class="w-1.5 h-12 bg-brand rounded-full"></div>
+                <div>
+                    <h2 class="text-3xl font-black uppercase tracking-tight">Denúncias Cowtry</h2>
+                    <p class="text-[10px] text-slate-500 font-bold uppercase tracking-widest">Preencha todos os campos obrigatórios</p>
+                </div>
+            </div>
+
+            <form id="complaintForm" class="space-y-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="input-group">
+                        <label class="block text-[10px] font-black text-slate-500 uppercase tracking-widest mb-3 ml-1">Seu Nick</label>
+                        <input type="text" id="denunciante" required class="w-full p-4 rounded-2xl text-sm text-white" placeholder="Ex: Galaxy_Developer">
+                    </div>
+                    <div class="input-group">
+                        <label class="block text-[10px] font-black text-slate-500 uppercase tracking-widest mb-3 ml-1">Nick do Infrator</label>
+                        <input type="text" id="denunciado" required class="w-full p-4 rounded-2xl text-sm text-white" placeholder="Ex: Galaxy_Developer">
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label class="block text-[10px] font-black text-slate-500 uppercase tracking-widest mb-3 ml-1">Tipo de Ocorrência</label>
+                    <select id="tipo" class="w-full p-4 rounded-2xl text-sm text-slate-400 appearance-none bg-slate-900/50">
+                        <option>Violação de Roleplay (Anti-RP)</option>
+                        <option>Abuso de Autoridade Staff</option>
+                        <option>Uso de Hacks/Cheats</option>
+                        <option>Qualquer outro tipo de quebra de regras</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label class="block text-[10px] font-black text-slate-500 uppercase tracking-widest mb-3 ml-1">Relatório dos Fatos</label>
+                    <textarea id="relato" rows="5" required class="w-full p-4 rounded-2xl text-sm text-white resize-none" placeholder="Descreva o ocorrido..."></textarea>
+                </div>
+
+                <div class="input-group">
+                    <label class="block text-[10px] font-black text-slate-500 uppercase tracking-widest mb-3 ml-1">Link de Provas</label>
+                    <input type="url" id="provas" required class="w-full p-4 rounded-2xl text-sm text-white" placeholder="https://youtube.com/...">
+                </div>
+
+                <button type="submit" id="submitBtn" class="w-full bg-brand py-5 rounded-2xl text-black font-black text-xs uppercase tracking-[0.2em] transition-all hover:brightness-110 active:scale-95 shadow-xl shadow-brand/10">
+                    Enviar Denúncia
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center">
+        <div class="flex justify-center items-center gap-2 opacity-30 grayscale mb-2">
+            <img src="https://i.postimg.cc/ry189QzN/IMG-20260222-WA0009.jpg" class="w-6 h-6 rounded" alt="">
+            <p class="text-[9px] font-bold uppercase tracking-widest">Cowtry RPG &copy; 2026</p>
+        </div>
+    </footer>
+
+    <script>
+        const webhookURL = "https://discord.com/api/webhooks/1475685049734139954/6Ks_y7beuCdK3x-uCf1uZZKVORDbCH9qtgWFB3alqPPlJUGYt2gsBFGT7yeRadmgEKpL"; 
+
+        document.getElementById('complaintForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const btn = document.getElementById('submitBtn');
+            btn.innerText = "ENVIANDO...";
+            btn.disabled = true;
+
+            const dados = {
+                username: "Corregedoria Cowtry",
+                avatar_url: "https://i.postimg.cc/ry189QzN/IMG-20260222-WA0009.jpg",
+                embeds: [{
+                    title: "🚨 NOVO REGISTRO DE DENÚNCIA",
+                    color: 10131711, 
+                    fields: [
+                        { name: "👤 Denunciante", value: document.getElementById('denunciante').value, inline: true },
+                        { name: "🚫 Denunciado (ID)", value: document.getElementById('denunciado').value, inline: true },
+                        { name: "📂 Categoria", value: document.getElementById('tipo').value, inline: false },
+                        { name: "📝 Relato", value: document.getElementById('relato').value, inline: false },
+                        { name: "🔗 Provas", value: document.getElementById('provas').value, inline: false }
+                    ],
+                    footer: { text: "Corregedoria • Cowtry RPG" },
+                    timestamp: new Date()
+                }]
+            };
+
+            fetch(webhookURL, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(dados)
+            })
+            .then(() => {
+                alert('Denúncia protocolada com sucesso!');
+                document.getElementById('complaintForm').reset();
+            })
+            .catch(err => {
+                alert('Erro ao enviar denúncia. Tente novamente.');
+                console.error(err);
+            })
+            .finally(() => {
+                btn.innerText = "ENVIAR DENÚNCIA AGORA";
+                btn.disabled = false;
+            });
+        });
+    </script>
+</body>
+</html>
